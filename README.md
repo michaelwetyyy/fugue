@@ -63,6 +63,10 @@ Do not substitute an arbitrary script for a missing managed integration helper o
 
 Read the [architecture](docs/architecture.md), [agent lifecycles](docs/agent-lifecycles.md), [GUI design](docs/gui-architecture.md), [source inbox](docs/source-inbox.md) and [runtime-directory policy](docs/runtime-directories.md). The [deployment guide](docs/local-user-deployment.md) and [cutover runbook](docs/attended-cutover-runbook.md) describe explicit operational changes; they are not build prerequisites.
 
+## Project credit
+
+Project contact: [Michael Wettasinghe](https://michael.tensorhost.com/).
+
 ## Licence
 
 Project code is released under the [MIT licence](LICENSE). Bundled fonts and third-party material retain their own licences and notices; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
